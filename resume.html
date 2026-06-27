@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adham Saeed — Resume (PDF)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --accent: #ff003c;
+      --bg: #0a0a0f;
+      --bg2: #12121a;
+      --text: #e8e8ec;
+      --muted: #a0a0b0;
+      --border: rgba(255,255,255,0.1);
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Tajawal", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px;
+    }
+    .resume {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--bg2);
+      padding: 40px;
+      border: 1px solid var(--border);
+    }
+    header {
+      text-align: center;
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 20px;
+      margin-bottom: 30px;
+    }
+    h1 {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 28px;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+    .title {
+      color: var(--accent);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 12px;
+    }
+    .contact-info {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 12px;
+      color: var(--muted);
+      font-family: "JetBrains Mono", monospace;
+    }
+    .contact-info a { color: var(--muted); }
+    section { margin-bottom: 28px; }
+    h2 {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 16px;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      margin-bottom: 12px;
+      border-inline-start: 3px solid var(--accent);
+      padding-inline-start: 10px;
+    }
+    p { color: var(--muted); font-size: 13px; margin-bottom: 10px; }
+    .skills-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .skill-item {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 12px;
+      color: var(--text);
+      padding: 6px 10px;
+      background: rgba(255,0,60,0.08);
+      border-inline-start: 2px solid var(--accent);
+    }
+    ul { padding-inline-start: 18px; }
+    li { color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+    .item { margin-bottom: 16px; }
+    .item h3 { font-size: 14px; color: var(--text); margin-bottom: 4px; }
+    .item .meta { font-size: 12px; color: var(--accent); font-family: "JetBrains Mono", monospace; margin-bottom: 4px; }
+    .item .org { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+    .tools {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tool-tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 11px;
+      padding: 3px 8px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+    .pdf-bar {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .pdf-btn {
+      display: inline-block;
+      padding: 10px 24px;
+      background: var(--accent);
+      color: #fff;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 13px;
+      text-decoration: none;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      border: none;
+    }
+    @media print {
+      body { padding: 0; background: #fff; color: #000; }
+      .resume { border: none; max-width: 100%; padding: 20px; background: #fff; }
+      .pdf-bar { display: none; }
+      :root { --bg: #fff; --bg2: #fff; --text: #000; --muted: #333; --border: #ccc; --accent: #c00012; }
+      h1, h2, h3, .skill-item, .item h3, .tool-tag { color: #000; }
+      .title, .item .meta { color: #c00012; }
+      .skill-item { background: #f5f5f5; }
+      .contact-info, .contact-info a { color: #333; }
+      p, li { color: #333; }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume">
+    <div class="pdf-bar">
+      <button class="pdf-btn" onclick="window.print()">⬇ حفظ كـ PDF</button>
+    </div>
+
+    <header>
+      <h1 id="rName">Adham Saeed Fahmy Shehata Mohamed</h1>
+      <div class="title">Marketing Specialist</div>
+      <div class="contact-info">
+        <span>📍 Menoufia, Egypt</span>
+        <span>📱 +20 111 785 9884</span>
+        <span>📱 +20 114 861 8037</span>
+        <a href="https://www.linkedin.com/in/adham-elanany-680abb388/">in/adham-elanany</a>
+        <a href="https://www.instagram.com/el__3anany/">@el__3anany</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profile</h2>
+      <p>A young Egyptian marketer passionate about data-driven growth, who chose the practical route early. Rather than waiting for credentials, I trained directly under established agency owners and marketing practitioners running real campaigns with substantial EGP budgets. Today I work comfortably across SEO, Meta Ads, Google Ads, and the full Google measurement stack (GTM, GA4, Looker Studio) plus server-side tracking via CAPI. I'm completing my Commerce degree at Menoufia University, fluent in Arabic (native) and English (B1), and actively seeking my first professional role where hard work meets opportunity.</p>
+    </section>
+
+    <section>
+      <h2>Core Skills</h2>
+      <div class="skills-list">
+        <div class="skill-item">SEO — 85%</div>
+        <div class="skill-item">Meta Ads — 80%</div>
+        <div class="skill-item">Google Ads — 80%</div>
+        <div class="skill-item">Google Tag Manager — 85%</div>
+        <div class="skill-item">Google Analytics 4 — 85%</div>
+        <div class="skill-item">Looker Studio — 80%</div>
+        <div class="skill-item">Google Sheets — 90%</div>
+        <div class="skill-item">Conversions API (CAPI) — 75%</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience & Training</h2>
+      <div class="item">
+        <div class="meta">2023 — PRESENT</div>
+        <h3>Advanced Practical Training in Digital Marketing</h3>
+        <div class="org">Under Agency Owners & Marketing Trainers</div>
+        <p>Intensive hands-on training under successful (though unofficially certified) marketing agency owners. Managing real advertising campaigns with substantial EGP budgets across Meta Ads and Google Ads, with full implementation of the measurement stack.</p>
+        <ul>
+          <li>Managed real advertising budgets</li>
+          <li>Implemented CAPI for conversion tracking</li>
+          <li>Built analytical Looker Studio dashboards</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="meta">ONGOING</div>
+        <h3>Bachelor of Commerce</h3>
+        <div class="org">Faculty of Commerce — Menoufia University</div>
+        <p>Undergraduate student completing a Commerce degree at Menoufia University, with self-directed focus on digital marketing and analytics alongside academic studies.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Languages</h2>
+      <ul>
+        <li><strong>Arabic</strong> — Native</li>
+        <li><strong>English</strong> — Intermediate (B1)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Tools Stack</h2>
+      <div class="tools">
+        <span class="tool-tag">Meta Ads Manager</span>
+        <span class="tool-tag">Google Ads</span>
+        <span class="tool-tag">Google Tag Manager</span>
+        <span class="tool-tag">Google Analytics 4</span>
+        <span class="tool-tag">Looker Studio</span>
+        <span class="tool-tag">Google Sheets</span>
+        <span class="tool-tag">Google Search Console</span>
+        <span class="tool-tag">Conversions API</span>
+        <span class="tool-tag">Facebook Business Suite</span>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

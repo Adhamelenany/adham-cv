@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adhamelenany.github.io/adham-cv/sitemap.xml
